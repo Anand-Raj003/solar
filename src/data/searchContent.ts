@@ -1,0 +1,15 @@
+export const searchContent = [
+  { title: "EPC Services", description: "Complete solar infrastructure delivery from concept to commissioning.", href: "/services", type: "Service" },
+  { title: "Installation & Commissioning", description: "Precision installation with performance-focused system activation.", href: "/services", type: "Service" },
+  { title: "Project Management", description: "Structured oversight ensuring seamless coordination.", href: "/services", type: "Service" },
+  { title: "Operation & Maintenance", description: "Lifecycle-focused support ensuring consistent performance.", href: "/services", type: "Service" },
+  { title: "Residential Rooftop Solar", description: "Smart rooftop solar solutions designed for efficiency.", href: "/services", type: "Service" },
+  { title: "Commercial Solar", description: "Solar power solutions for businesses and industries.", href: "/services", type: "Service" },
+  { title: "Industrial Solar", description: "Large scale solar power systems for industrial use.", href: "/services", type: "Service" },
+  { title: "Saving Calculator", description: "Calculate your potential solar savings.", href: "/saving-calculator", type: "Page" },
+  { title: "About Us", description: "Learn more about RJ Sunsol Green Energy.", href: "/about", type: "Page" },
+  { title: "Our Projects", description: "Explore our successful solar installations.", href: "/projects", type: "Page" },
+  { title: "Products", description: "View our solar panels and components.", href: "/products", type: "Page" },
+  { title: "Blogs", description: "Read the latest in solar energy and sustainability.", href: "/blogs", type: "Page" },
+  { title: "Contact Us", description: "Get in touch for a solar consultation.", href: "/contact", type: "Page" },
+];
